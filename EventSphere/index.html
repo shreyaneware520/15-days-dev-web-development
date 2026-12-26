@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; form-action 'none'; connect-src 'none'">
-  <title>Campus festival | EventSphere</title>
+  <title>Soundwave 2027 | EventSphere</title>
   <link rel="stylesheet" href="css/style.css">
   <script defer src="js/events.js"></script>
   <script defer src="js/main.js"></script>
@@ -14,7 +14,8 @@
     <a class="brand" href="index.html"><span aria-hidden="true">✳</span>EventSphere</a>
     <nav>
       <a href="index.html">Home</a>
-      <a href="index.html#schedule">Events</a>
+      <a href="#schedule">All Events</a>
+      <a href="event.html?mode=register">Register</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
@@ -22,10 +23,13 @@
   <main class="wrap">
     <section class="hero">
       <div>
-        <p class="label">Northstar College · 12–14 Feb 2027</p>
-        <h1>Campus<br>in full <em>volume.</em></h1>
-        <p>Three days of music, art and friendly competition. Find your place on stage or in the crowd.</p>
-        <a class="button" href="#schedule">Explore events <span aria-hidden="true">↓</span></a>
+        <p class="label">Northstar College · Soundwave · 12–14 February 2027</p>
+        <h1>Three Days.<br>Endless Experiences.<br><em>One Campus.</em></h1>
+        <p>Discover music, creativity, technology and unforgettable campus experiences at Northstar College's annual Soundwave festival.</p>
+        <div class="hero-actions">
+          <a class="button" href="#schedule">Explore Events <span aria-hidden="true">↓</span></a>
+          <a class="button button-secondary" href="event.html?mode=register">Register Now</a>
+        </div>
       </div>
       <div class="feature">
         <img src="assets/festival.svg" alt="Illustrated festival boombox">
@@ -33,8 +37,42 @@
       </div>
     </section>
 
+    <section id="featured-events" class="featured-section">
+      <div class="section-heading">
+        <div>
+          <p class="label">Festival highlights</p>
+          <h2>Featured events</h2>
+        </div>
+      </div>
+      <div id="featuredEvents" class="featured-grid"></div>
+    </section>
+
     <section id="schedule">
-      <h2>Upcoming events</h2>
+      <div class="section-heading">
+        <div>
+          <p class="label">Festival programme</p>
+          <h2>Find your next experience</h2>
+        </div>
+        <p id="eventCount" class="event-count" aria-live="polite"></p>
+      </div>
+      <div class="programme-controls">
+        <div class="search-row">
+          <label for="eventSearch">Search events</label>
+          <div class="search-field">
+            <input id="eventSearch" type="search" placeholder="Search by event name">
+            <button id="clearSearch" type="button" class="clear-button" hidden>Clear</button>
+          </div>
+        </div>
+        <div class="filter-group">
+          <p class="filter-label">Category</p>
+          <div id="categoryFilters" class="filter-buttons" aria-label="Filter events by category"></div>
+        </div>
+        <div class="filter-group">
+          <p class="filter-label">Festival day</p>
+          <div id="dateFilters" class="filter-buttons" aria-label="Filter events by date"></div>
+        </div>
+      </div>
+      <p id="noResults" class="no-results" role="status" hidden>No events match your search and filters.</p>
       <div id="events"></div>
       <template id="card">
         <a class="card">
@@ -45,6 +83,8 @@
             <h3></h3>
             <p class="time"></p>
             <p class="venue"></p>
+            <p class="card-description"></p>
+            <span class="card-action">View Details →</span>
           </div>
         </a>
       </template>

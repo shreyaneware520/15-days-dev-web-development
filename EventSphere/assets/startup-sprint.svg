@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360">
+  <rect width="600" height="360" fill="#9edac5"/>
+  <g stroke="#20182f" stroke-width="10" stroke-linejoin="round">
+    <path d="M105 285V155l195-75 195 75v130z" fill="#fffaf0"/>
+    <rect x="260" y="205" width="80" height="80" fill="#c2acff"/>
+    <circle cx="300" cy="155" r="45" fill="#e0ff64"/>
+    <path d="M300 120v70M265 155h70" fill="none"/>
+  </g>
+  <text x="300" y="330" text-anchor="middle" fill="#20182f" font-family="Arial,sans-serif" font-weight="800" font-size="24">STARTUP SPRINT</text>
+</svg>

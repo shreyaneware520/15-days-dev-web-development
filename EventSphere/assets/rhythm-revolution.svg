@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360">
+  <rect width="600" height="360" fill="#ff9aca"/>
+  <g stroke="#20182f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="300" cy="105" r="42" fill="#fffaf0"/>
+    <path d="M300 147l-25 85 80 65M275 232l-82 65M300 147l95 65M395 212l60 45" fill="#c2acff"/>
+    <path d="M130 100l55 40M470 100l-55 40" fill="none"/>
+  </g>
+  <text x="300" y="335" text-anchor="middle" fill="#20182f" font-family="Arial,sans-serif" font-weight="800" font-size="24">RHYTHM REVOLUTION</text>
+</svg>

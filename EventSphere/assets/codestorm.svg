@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360">
+  <rect width="600" height="360" fill="#e0ff64"/>
+  <g stroke="#20182f" stroke-width="10" stroke-linejoin="round">
+    <rect x="95" y="60" width="410" height="230" rx="18" fill="#fffaf0"/>
+    <path d="M95 105h410" fill="none"/>
+    <circle cx="125" cy="82" r="7" fill="#ff8853"/>
+    <circle cx="150" cy="82" r="7" fill="#c2acff"/>
+    <path d="M210 160l-55 45 55 45M390 160l55 45-55 45M330 145l-60 120" fill="none"/>
+  </g>
+  <text x="300" y="330" text-anchor="middle" fill="#20182f" font-family="Arial,sans-serif" font-weight="800" font-size="24">CODESTORM</text>
+</svg>

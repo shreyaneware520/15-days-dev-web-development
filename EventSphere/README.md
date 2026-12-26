@@ -16,9 +16,9 @@ The website uses HTML5, CSS3 and vanilla JavaScript. It needs no build step, dat
 
 ## Explore the festival
 
-The responsive homepage highlights Soundwave and lists six events from 12–14 February 2027. Select a card to see its description, date, time and venue. Use **All events** to return to the programme.
+The responsive homepage highlights Soundwave and lists nine events from 12–14 February 2027. Search event names, combine category and date filters, and select cards to see complete details. Use **All events** to return to the programme.
 
-Try the registration form with a fictional student and year of study. Both selections are required. A valid submission displays an inline demo message. No information is sent or stored and no seat is reserved. All events, contacts and participant names are fictional.
+Try the registration form with a fictional student name, email, event and year of study. All fields are required. A valid submission displays an inline demo message. No information is sent or stored and no seat is reserved. All events, contacts and participant names are fictional.
 
 ## Code guide
 
@@ -26,7 +26,7 @@ Try the registration form with a fictional student and year of study. Both selec
 | --- | --- |
 | [index.html](index.html) | Navigation, featured event, event card template and footer |
 | [event.html](event.html) | Details page and registration form |
-| [js/events.js](js/events.js) | Six event objects in schedule order |
+| [js/events.js](js/events.js) | Nine event objects in schedule order |
 | [js/main.js](js/main.js) | Card rendering, event lookup and demo validation |
 | [css/style.css](css/style.css) | Shared styles, transitions and responsive layouts |
 | [assets](assets/) | Original SVG festival artwork and posters |

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360">
+  <rect width="600" height="360" fill="#ff9f68"/>
+  <g stroke="#20182f" stroke-width="9" stroke-linejoin="round">
+    <rect x="150" y="45" width="300" height="240" rx="8" fill="#fffaf0"/>
+    <circle cx="250" cy="145" r="55" fill="#c2acff"/>
+    <path d="M210 230l60-90 55 55 48-40 45 75z" fill="#e0ff64"/>
+    <path d="M150 45l-42-30M450 45l42-30M150 285l-42 30M450 285l42 30" fill="none"/>
+  </g>
+  <text x="300" y="330" text-anchor="middle" fill="#20182f" font-family="Arial,sans-serif" font-weight="800" font-size="24">CANVAS CARNIVAL</text>
+</svg>

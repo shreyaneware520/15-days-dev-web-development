@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360">
+  <rect width="600" height="360" fill="#c2acff"/>
+  <g stroke="#20182f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="300" cy="145" r="75" fill="#ff8eb3"/>
+    <circle cx="300" cy="145" r="48" fill="#fffaf0"/>
+    <path d="M300 70v150M225 145h150" stroke="#20182f"/>
+    <path d="M120 280l45-150 45 150M390 280l45-150 45 150" fill="#e0ff64"/>
+    <rect x="270" y="220" width="60" height="105" rx="12" fill="#20182f"/>
+  </g>
+  <text x="300" y="335" text-anchor="middle" fill="#20182f" font-family="Arial,sans-serif" font-weight="800" font-size="24">BATTLE OF BANDS</text>
+</svg>
