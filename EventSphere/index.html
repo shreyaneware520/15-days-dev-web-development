@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; form-action 'none'; connect-src 'none'">
+  <title>Campus festival | EventSphere</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/events.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="index.html"><span aria-hidden="true">✳</span>EventSphere</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="index.html#schedule">Events</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <p class="label">Northstar College · 12–14 Feb 2027</p>
+        <h1>Campus<br>in full <em>volume.</em></h1>
+        <p>Three days of music, art and friendly competition. Find your place on stage or in the crowd.</p>
+        <a class="button" href="#schedule">Explore events <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="feature">
+        <img src="assets/festival.svg" alt="Illustrated festival boombox">
+        <a id="featured"></a>
+      </div>
+    </section>
+
+    <section id="schedule">
+      <h2>Upcoming events</h2>
+      <div id="events"></div>
+      <template id="card">
+        <a class="card">
+          <img alt="">
+          <span class="date"></span>
+          <div class="info">
+            <p class="category"></p>
+            <h3></h3>
+            <p class="time"></p>
+            <p class="venue"></p>
+          </div>
+        </a>
+      </template>
+    </section>
+    <noscript>Enable JavaScript to see the festival programme.</noscript>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap">
+      <strong>EventSphere · Northstar College</strong>
+      <span>Festival desk · events@northstar.example</span>
+      <small>Fictional campus and events · JIT ACM 15 Days Dev Challenge 2026</small>
+    </div>
+  </footer>
+</body>
+</html>

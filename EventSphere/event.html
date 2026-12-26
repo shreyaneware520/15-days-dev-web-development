@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; form-action 'none'; connect-src 'none'">
+  <title>Event details | EventSphere</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/events.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="index.html"><span aria-hidden="true">✳</span>EventSphere</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="index.html#schedule">Events</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <a class="back" href="index.html#schedule">← All events</a>
+    <p id="missing" hidden>Event unavailable. Choose an event from the programme.</p>
+    <noscript>Enable JavaScript to view this event.</noscript>
+    <div id="details" hidden>
+      <article>
+        <img id="poster" alt="">
+        <p class="category"></p>
+        <h1></h1>
+        <p id="description"></p>
+        <dl>
+          <dt>Date</dt><dd class="date"></dd>
+          <dt>Time</dt><dd class="time"></dd>
+          <dt>Venue</dt><dd class="venue"></dd>
+        </dl>
+      </article>
+      <form autocomplete="off">
+        <h2>Demo registration</h2>
+        <p>Choose a fictional student to try the form. This demo does not reserve seats or save information.</p>
+        <label for="participant">Sample student</label>
+        <select id="participant" required>
+          <option value="">Choose a student</option>
+          <option>Ari Vale</option>
+          <option>Riya Bloom</option>
+          <option>Kai Moon</option>
+        </select>
+        <label for="year">Year of study</label>
+        <select id="year" required>
+          <option value="">Choose a year</option>
+          <option>First year</option>
+          <option>Second year</option>
+          <option>Third year</option>
+          <option>Fourth year</option>
+        </select>
+        <button class="button" type="submit">Try registration →</button>
+        <p id="result" role="status"></p>
+      </form>
+    </div>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap">
+      <strong>EventSphere · Northstar College</strong>
+      <span>Festival desk · events@northstar.example</span>
+      <small>Fictional campus and events · JIT ACM 15 Days Dev Challenge 2026</small>
+    </div>
+  </footer>
+</body>
+</html>

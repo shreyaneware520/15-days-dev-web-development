@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 360">
+ <g stroke="#20182f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+  <path fill="#ff8853" d="M241 4l38 67 85-58-5 85 110-20-54 72 76 41-85 25 35 97-112-37-38 75-55-70-95 68 13-81-132 28 64-87-71-40 101-30-49-86 118 37z"/>
+  <g transform="rotate(-9 250 180)">
+   <rect x="136" y="60" width="228" height="91" rx="14" fill="#20182f"/>
+   <rect x="153" y="76" width="194" height="66" rx="6" fill="#c2acff"/>
+   <path d="M83 117L42 25M380 101h24v18h-24z" fill="#fff"/>
+   <rect x="73" y="117" width="374" height="193" rx="22" fill="#20182f"/>
+   <rect x="65" y="107" width="374" height="193" rx="22" fill="#e0ff64"/>
+   <rect x="89" y="126" width="250" height="24" rx="5" fill="#fffaf0"/>
+   <path d="M113 140h174m-130-11v17m159-14v12"/>
+   <circle cx="368" cy="138" r="11" fill="#ff8751"/><circle cx="404" cy="138" r="11" fill="#ff8751"/>
+   <g id="speaker" fill="#20182f">
+    <circle cx="143" cy="220" r="59"/>
+    <circle cx="143" cy="220" r="46" stroke="#ba9eff" stroke-width="3"/>
+    <circle cx="143" cy="220" r="35" stroke="#ba9eff" stroke-width="3"/>
+    <circle cx="143" cy="220" r="21" fill="#ff9aca"/>
+   </g>
+   <use href="#speaker" x="218"/>
+   <rect x="213" y="193" width="78" height="54" rx="6" fill="#fffaf0"/>
+   <circle cx="235" cy="218" r="7"/><circle cx="269" cy="218" r="7"/>
+   <path d="M222 175h60m-55 88h50"/>
+  </g>
+  <path fill="#fffaf0" d="M409 7q1 39 37 43-36 4-37 42-4-38-39-42 35-4 39-43zM74 227q2 38 39 42-37 3-39 43-4-40-40-43 36-4 40-42z"/>
+ </g>
+</svg>
